@@ -1,3 +1,3 @@
 # Odin Recipes
 
-Website básico de receitas criado como parte do The Odin Project, com foco em HTML.
+Basic recipes website created as a part of The Odin Project, focusing on HTML.
