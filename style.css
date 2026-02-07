@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "EB Garamond", sans-serif;
+}
+
+header {
+    text-align: center;
+    font-size: 32px;
+    background-color: #eee;
+    padding: 8px;
+}
+
+#check-recipes {
+    text-align: center;
+    font-size: 48px;
+    margin: 24px auto;
+}
+
+ul {
+    text-align: center;
+}
+
+li {
+    display: inline-block;
+    margin: 0 24px;
+    width: 20%;
+    height: 500px;
+    font-size: 32px;
+    background-color: #eee;
+    border-radius: 8px;
+    vertical-align: top;
+}
+
+li > a:hover {
+    color: darkmagenta;
+}
+
+a {
+    color: darkblue;
+    text-decoration: none;
+}
+
+li > p {
+    margin: 8px;
+    text-align: justify;
+}
