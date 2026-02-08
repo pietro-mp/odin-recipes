@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "EB Garamond", sans-serif;
+    font-family: "Segoe UI", sans-serif;
 }
 
 header {
@@ -10,6 +10,7 @@ header {
     font-size: 32px;
     background-color: #eee;
     padding: 8px;
+    font-family: "EB Garamond";
 }
 
 #check-recipes {
@@ -24,17 +25,14 @@ ul {
 
 li {
     display: inline-block;
-    margin: 0 24px;
-    width: 20%;
-    height: 500px;
-    font-size: 32px;
+    margin: 16px;
+    width: 25%;
+    height: 640px;
+    font-size: 24px;
     background-color: #eee;
     border-radius: 8px;
     vertical-align: top;
-}
-
-li > a:hover {
-    color: darkmagenta;
+    padding: 10px;
 }
 
 a {
@@ -42,7 +40,17 @@ a {
     text-decoration: none;
 }
 
+a:hover {
+    color: darkmagenta;
+}
+
 li > p {
     margin: 8px;
     text-align: justify;
+}
+
+img {
+    max-width: 90%;
+    border-radius: 8px;
+    margin: 12px auto;
 }
